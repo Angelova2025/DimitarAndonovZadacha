@@ -1,0 +1,40 @@
+vboxuser@Ubuntu26:~/Task1$ cd ..
+vboxuser@Ubuntu26:~$ cd Documents
+vboxuser@Ubuntu26:~/Documents$ cd linux_tasks
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ mkdir task2
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ ls
+exercises  lessons  task2
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ ls
+task2
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ cd task2
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2$ mkdir work ready backup
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2$ ls
+backup  ready  work
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2$ cd work
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ touch plan.txt draft.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ nano plan.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ sort.plan
+sort.plan: command not found
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ sort.plan.txt
+sort.plan.txt: command not found
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ cp plan.txt backup
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ nano plan.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ nano week1.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ cp week1.txt ready
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ ls
+backup  draft.txt  plan.txt  ready  week1.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ rmdir draft.txt
+rmdir: failed to remove 'draft.txt': Not a directory
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ rm draft.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ ls
+backup  plan.txt  ready  week1.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2/work$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2$ rmdir task2
+rmdir: failed to remove 'task2': No such file or directory
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task2$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ rmdir task2
+rmdir: failed to remove 'task2': Directory not empty
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ rm task2
+rm: cannot remove 'task2': Is a directory
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ rmdir task2
+rmdir: failed to remove 'task2': Directory not em

@@ -1,0 +1,62 @@
+vboxuser@Ubuntu26:~$ cd Documents
+vboxuser@Ubuntu26:~/Documents$ cd linux_tasks
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ mkdir task4
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ cd task4
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ mkdir incoming teams archive temp
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ ls
+archive  incoming  teams  temp
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ cd incoming
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ nano blue_draft.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ cd incoming
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ nano green_draft.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ ls
+blue_draft.txt  green_draft.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ sort green_draft.txt
+Denis
+Georgi
+Petya
+Viktor
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ sort blue_draft.txt
+Ani
+Boris
+Elena
+Maria
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ cp green_draft.txt arcive
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ cp blue_draft.txt archive
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ cd archive
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/archive$ nano green_draft.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/archive$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ cd incoming
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ nano blue.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ nano green.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ cp blue.txt ble.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ mv ble.txt temp
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ cp green.txt gren.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ mv gren.txt temp
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/incoming$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ cd temp
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ chmod 644 *
+chmod: cannot access '*': No such file or directory
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ chmod 644 gren.txt
+chmod: cannot access 'gren.txt': No such file or directory
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ chmod 644 *
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ ls -l
+total 8
+-rw-r--r-- 1 vboxuser vboxuser 16 Nov 27 08:41 blue.txt
+-rw-r--r-- 1 vboxuser vboxuser 33 Nov 27 08:42 green.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ chmod 640 green.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ cd temp
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ rmdir green.txt blue.txt
+rmdir: failed to remove 'green.txt': Not a directory
+rmdir: failed to remove 'blue.txt': Not a directory
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ rm green.txt blue.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ ls -l
+total 0
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4/temp$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task4$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ 
+
+

@@ -1,0 +1,40 @@
+vboxuser@Ubuntu26:~/Task2$ cd ..
+vboxuser@Ubuntu26:~$ cd Documents
+vboxuser@Ubuntu26:~/Documents$ cd linux_tasks
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ mkdir task3
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ cd task3
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3$ mkdir working shared private
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3$ ls
+private  shared  working
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3$ cd working
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/working$ touch participants.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/working$ nano participants.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/working$ sort participants.txt
+Anna
+Boris
+Elena
+Georgi
+Maria
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/working$ cp participants.txt shared
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/working$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3$ cd shared
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/shared$ ls
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/shared$ ls -l
+total 4
+-rw-rw-r-- 1 vboxuser vboxuser 30 Nov 27 07:36 club_list.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/shared$ chmod 644 
+chmod: missing operand
+Try 'chmod --help' for more information.
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/shared$ chmod 644 *
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/shared$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3$ cd private
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/private$ chmod 300 *
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/private$ ls -l
+total 4
+--wx------ 1 vboxuser vboxuser 30 Nov 27 07:36 club_backup.txt
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3/private$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks/task3$ cd ..
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ cd shared
+bash: cd: shared: No such file or directory
+vboxuser@Ubuntu26:~/Documents/linux_tasks$ cd task3
+
